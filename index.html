@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HealthTech — AI-Powered Wellness Guide</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Community Banner -->
+  <div class="top-strip">
+    <div class="container top-strip-inner">
+      <div class="inst-info">
+        <span class="inst-badge">HealthTech</span>
+        <span class="divider">•</span>
+        <span>Promoting a Healthier Community with AI</span>
+      </div>
+      <div class="csp-pill">Community Service Project</div>
+    </div>
+  </div>
+
+  <!-- Header Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="HealthTech Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="18" cy="18" r="16" stroke="#1b8a4b" stroke-width="2.5" fill="#e8f7ee"/>
+            <path d="M18 11c1.3 0 2.3-1 2.3-2.3S19.3 6.4 18 6.4s-2.3 1-2.3 2.3S16.7 11 18 11Z" fill="#1b8a4b"/>
+            <path d="M11 13.5c2.2 2.4 4.5 3.6 7 3.6s4.8-1.2 7-3.6l1.7 1.7c-2.2 2.5-4.5 4.2-6.7 4.8V28h-4v-8c-2.2-.6-4.5-2.3-6.7-4.8l1.7-1.7Z" fill="#1b8a4b"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>HealthTech</strong>
+          <small>AI-Powered Wellness Guide</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="#features">Key Features</a>
+        <a href="#wellness-guide">Wellness Guide</a>
+        <a href="#ai-assistant">AI Assistant</a>
+        <a href="#daily-summary">Quick Guidelines</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-kicker">AI-Powered Wellness Guide</div>
+          <h1>Promoting a <span>Healthier Community</span> with AI</h1>
+          <p class="hero-desc">
+            A practical, everyday wellness companion built around evidence-based public health guidance—combining
+            personalized health tips, nutrition guidance, fitness planning, mental well-being, sleep support,
+            and hygiene care in one easy-to-use website.
+          </p>
+          <div class="hero-actions">
+            <a href="#wellness-guide" class="btn btn-primary">Explore Wellness Tools</a>
+            <a href="#ai-assistant" class="btn btn-outline">Ask AI Wellness Guide</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <strong>Core Wellness Pillars</strong>
+              <span>Nutrition, Fitness, Sleep, Mind &amp; Hygiene</span>
+            </div>
+            <div class="stat-item">
+              <strong>Interactive Tools</strong>
+              <span>Calculators, Timers &amp; Trackers</span>
+            </div>
+            <div class="stat-item">
+              <strong>Public Health Aligned</strong>
+              <span>WHO &amp; CDC Evidence-Based Tips</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Phone Preview -->
+        <div class="hero-visual">
+          <div class="phone-mockup" aria-label="HealthTech App Preview">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <div class="phone-bot-banner">
+                <div class="bot-avatar" aria-hidden="true">🤖</div>
+                <div>
+                  <strong>HealthTech AI</strong>
+                  <span>Tap a wellness guide module</span>
+                </div>
+              </div>
+              <div class="phone-menu" id="phoneMenu">
+                <button class="phone-menu-item active" data-target-tab="nutrition">
+                  <span class="pm-icon pm-red">🍎</span>
+                  <span>Nutrition Tips</span>
+                  <span class="pm-arrow">›</span>
+                </button>
+                <button class="phone-menu-item" data-target-tab="fitness">
+                  <span class="pm-icon pm-blue">🏃</span>
+                  <span>Fitness Guide</span>
+                  <span class="pm-arrow">›</span>
+                </button>
+                <button class="phone-menu-item" data-target-tab="sleep">
+                  <span class="pm-icon pm-cyan">🛏️</span>
+                  <span>Sleep Health</span>
+                  <span class="pm-arrow">›</span>
+                </button>
+                <button class="phone-menu-item" data-target-tab="mental">
+                  <span class="pm-icon pm-purple">🪷</span>
+                  <span>Mental Well-being</span>
+                  <span class="pm-arrow">›</span>
+                </button>
+                <button class="phone-menu-item" data-target-tab="hygiene">
+                  <span class="pm-icon pm-teal">💧</span>
+                  <span>Hygiene &amp; Care</span>
+                  <span class="pm-arrow">›</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Key Features Section -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">Key Features</span>
+          <h2>Complete Daily Wellness Support</h2>
+          <p>Select any feature card below to open its interactive guide and public-health tips.</p>
+        </div>
+
+        <div class="features-grid">
+          <button class="feature-card card-green" data-open-tab="personalized">
+            <div class="feature-icon" aria-hidden="true">📋</div>
+            <h3>Personalized Health Tips</h3>
+            <p>Actionable daily health recommendations tailored to your life stage, hydration, and wellness goals.</p>
+            <span class="feature-link">Open Tool →</span>
+          </button>
+
+          <button class="feature-card card-amber" data-open-tab="nutrition">
+            <div class="feature-icon" aria-hidden="true">🥗</div>
+            <h3>Nutrition Guidance</h3>
+            <p>WHO/CDC balanced plate habits, daily water estimator, and smart food-label and sugar/salt limits.</p>
+            <span class="feature-link">Open Tool →</span>
+          </button>
+
+          <button class="feature-card card-blue" data-open-tab="fitness">
+            <div class="feature-icon" aria-hidden="true">🏃‍♂️</div>
+            <h3>Fitness Planning</h3>
+            <p>BMI checker, weekly aerobic and strength goals, and structured beginner-to-active routines.</p>
+            <span class="feature-link">Open Tool →</span>
+          </button>
+
+          <button class="feature-card card-purple" data-open-tab="mental">
+            <div class="feature-icon" aria-hidden="true">🧠</div>
+            <h3>Mental Well-being</h3>
+            <p>Interactive guided breathing timer, daily gratitude log, and evidence-based stress-relief habits.</p>
+            <span class="feature-link">Open Tool →</span>
+          </button>
+
+          <button class="feature-card card-cyan" data-open-tab="sleep">
+            <div class="feature-icon" aria-hidden="true">😴</div>
+            <h3>Sleep Support</h3>
+            <p>Sleep-cycle bedtime planner and restorative sleep hygiene guidelines for better focus and recovery.</p>
+            <span class="feature-link">Open Tool →</span>
+          </button>
+
+          <button class="feature-card card-teal" data-open-tab="hygiene">
+            <div class="feature-icon" aria-hidden="true">🧼</div>
+            <h3>Hygiene &amp; Care</h3>
+            <p>Interactive daily hygiene tracker covering proper handwashing, oral care, and preventive cleanliness.</p>
+            <span class="feature-link">Open Tool →</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Wellness Guide Section -->
+    <section class="section section-alt" id="wellness-guide">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">Interactive Wellness Guide</span>
+          <h2>Practical Tools &amp; Evidence-Based Health Tips</h2>
+          <p>Explore every module to calculate personal targets, track healthy habits, and read practical WHO &amp; CDC tips.</p>
+        </div>
+
+        <div class="tabs-bar" role="tablist" aria-label="Wellness Guide Modules">
+          <button class="tab-btn active" role="tab" aria-selected="true" data-tab="personalized">Personalized Health Tips</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-tab="nutrition">Nutrition Guidance</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-tab="fitness">Fitness Planning</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-tab="mental">Mental Well-being</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-tab="sleep">Sleep Support</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-tab="hygiene">Hygiene &amp; Care</button>
+        </div>
+
+        <div class="tab-panels">
+          <!-- 1. Personalized Health Tips -->
+          <div class="tab-panel active" id="panel-personalized">
+            <div class="panel-grid">
+              <div class="panel-card">
+                <h3>Personalized Daily Wellness Check-In</h3>
+                <p>Choose your life stage, wellness focus, and water intake for tailored preventive health tips.</p>
+                <form id="tipsForm" class="tool-form">
+                  <label>
+                    <span>Life Stage</span>
+                    <select id="ageGroup">
+                      <option value="youth">Youth / Young Adult</option>
+                      <option value="adult">Working Adult</option>
+                      <option value="older">Older Adult</option>
+                    </select>
+                  </label>
+                  <label>
+                    <span>Primary Wellness Focus</span>
+                    <select id="healthGoal">
+                      <option value="energy">Steady Daily Energy</option>
+                      <option value="heart">Heart &amp; Metabolic Health</option>
+                      <option value="stress">Calm Mind &amp; Focus</option>
+                      <option value="immunity">Immune &amp; Preventive Care</option>
+                    </select>
+                  </label>
+                  <label>
+                    <span>Water Intake Today (glasses)</span>
+                    <input type="number" id="waterGlasses" min="0" max="20" value="5" />
+                  </label>
+                  <button type="submit" class="btn btn-primary">Generate Personalized Tips</button>
+                </form>
+              </div>
+              <div class="panel-card result-card" id="personalizedResult">
+                <h3>Your Recommended Health Tips</h3>
+                <ul class="tip-list" id="personalizedTipList">
+                  <li><strong>Hydration Habit:</strong> Carry a reusable bottle and sip plain water steadily through the day; replace sugary sodas with water or infused citrus water.</li>
+                  <li><strong>Break Sitting Time:</strong> Replace prolonged sitting with light movement—every minute of activity counts toward heart and metabolic health.</li>
+                  <li><strong>Balanced Plate:</strong> Aim for ~400 g (about 5 servings) of varied colorful fruits and vegetables daily alongside whole grains and legumes.</li>
+                  <li><strong>Preventive Routine:</strong> Pair 7+ hours of sleep with regular hand hygiene and periodic blood pressure, blood sugar, and dental checkups.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2. Nutrition Guidance -->
+          <div class="tab-panel" id="panel-nutrition">
+            <div class="panel-grid">
+              <div class="panel-card">
+                <h3>Daily Hydration &amp; Sugar/Salt Check</h3>
+                <p>Estimate your daily fluid baseline (~35 ml per kg body weight) and review WHO daily nutrition targets.</p>
+                <div class="tool-form">
+                  <label>
+                    <span>Body Weight (kg)</span>
+                    <input type="number" id="weightForWater" min="25" max="200" value="65" />
+                  </label>
+                  <button type="button" id="calcWaterBtn" class="btn btn-primary">Calculate Hydration Target</button>
+                </div>
+                <div class="inline-result" id="waterResult">
+                  Recommended daily fluid baseline: <strong>2.28 Liters</strong> (~9 glasses/day, mostly plain water).
+                </div>
+                <div class="micro-metrics">
+                  <div class="metric-box"><strong>400 g+</strong><span>Fruits &amp; veggies / day</span></div>
+                  <div class="metric-box"><strong>&lt; 5 g</strong><span>Salt limit / day (~1 tsp)</span></div>
+                  <div class="metric-box"><strong>&lt; 10%</strong><span>Free sugar energy limit</span></div>
+                </div>
+              </div>
+              <div class="panel-card result-card">
+                <h3>WHO &amp; CDC Nutrition Tips</h3>
+                <ul class="tip-list">
+                  <li><strong>Eat Colorful Produce:</strong> Include at least two differently colored fruits or vegetables at meals (~5 servings/day) for vitamins, minerals, and antioxidants.</li>
+                  <li><strong>Choose Whole Grains &amp; Plant Proteins:</strong> Pick oats, brown rice, whole wheat, and millets alongside beans, lentils, nuts, seeds, fish, or poultry.</li>
+                  <li><strong>Choose Healthy Fats:</strong> Keep total fat under 30% of daily energy; favor unsaturated fats (olive oil, nuts, avocados) and avoid industrial trans fats.</li>
+                  <li><strong>Shop Fresh &amp; Read Labels:</strong> Focus on fresh perimeter foods, inspect labels for hidden sodium/sugars, and skip sugary drinks.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. Fitness Planning -->
+          <div class="tab-panel" id="panel-fitness">
+            <div class="panel-grid">
+              <div class="panel-card">
+                <h3>BMI Checker &amp; Activity Planner</h3>
+                <p>Calculate your Body Mass Index (BMI) and generate a weekly routine aligned with WHO physical activity guidelines.</p>
+                <div class="tool-form">
+                  <div class="two-col">
+                    <label>
+                      <span>Height (cm)</span>
+                      <input type="number" id="bmiHeight" min="100" max="230" value="170" />
+                    </label>
+                    <label>
+                      <span>Weight (kg)</span>
+                      <input type="number" id="bmiWeight" min="25" max="200" value="65" />
+                    </label>
+                  </div>
+                  <label>
+                    <span>Activity Plan</span>
+                    <select id="fitnessLevel">
+                      <option value="beginner">Starter Routine (20–30 min/day)</option>
+                      <option value="intermediate">Active Routine (150–300 min/week target)</option>
+                      <option value="gentle">Gentle Mobility &amp; Balance</option>
+                    </select>
+                  </label>
+                  <button type="button" id="calcBmiBtn" class="btn btn-primary">Check BMI &amp; Update Plan</button>
+                </div>
+                <div class="inline-result" id="bmiResult">
+                  Estimated BMI: <strong>22.5</strong> (Normal range)
+                </div>
+              </div>
+              <div class="panel-card result-card">
+                <h3>Evidence-Based Fitness Tips &amp; Plan</h3>
+                <ul class="tip-list" id="fitnessPlanList">
+                  <li><strong>Weekly Aerobic Target:</strong> Aim for 150–300 minutes of moderate activity (brisk walking, cycling, swimming) or 75–150 minutes of vigorous activity per week.</li>
+                  <li><strong>Strength Training (2+ Days/Week):</strong> Work all major muscle groups with bodyweight squats, push-ups, resistance bands, or light weights.</li>
+                  <li><strong>Break Up Sitting:</strong> Stand, stretch, or walk for 2–5 minutes every hour—some movement is always better than none.</li>
+                  <li><strong>Daily Warm-Up &amp; Cool-Down:</strong> Start with 5 minutes of gentle joint mobility and finish with slow stretching.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4. Mental Well-being -->
+          <div class="tab-panel" id="panel-mental">
+            <div class="panel-grid">
+              <div class="panel-card breathing-card">
+                <h3>4-4-6 Guided Breathing &amp; Gratitude Log</h3>
+                <p>Slow breathing activates your body's relaxation response. Pair it with a quick daily gratitude note saved in your browser.</p>
+                <div class="breath-circle-wrap">
+                  <div class="breath-circle" id="breathCircle">
+                    <span id="breathLabel">Ready</span>
+                  </div>
+                </div>
+                <div class="breath-controls">
+                  <button type="button" id="startBreathBtn" class="btn btn-primary">Start Breathing</button>
+                  <button type="button" id="stopBreathBtn" class="btn btn-outline">Stop</button>
+                </div>
+
+                <div class="gratitude-box">
+                  <label for="gratitudeInput">Quick Gratitude Note (saved locally)</label>
+                  <div class="gratitude-row">
+                    <input type="text" id="gratitudeInput" placeholder="One good thing from today..." />
+                    <button type="button" id="saveGratitudeBtn" class="btn btn-primary btn-sm">Save</button>
+                  </div>
+                  <ul class="gratitude-list" id="gratitudeList"></ul>
+                </div>
+              </div>
+              <div class="panel-card result-card">
+                <h3>WHO &amp; CDC Mental Well-being Tips</h3>
+                <ul class="tip-list">
+                  <li><strong>Move for Mood:</strong> Regular physical activity releases endorphins, lowers stress hormones, and helps ease symptoms of anxiety and low mood.</li>
+                  <li><strong>Unplug Intentionally:</strong> Limit continuous news and social media scrolling when it triggers worry or mental fatigue.</li>
+                  <li><strong>Ground Yourself:</strong> Use slow deep breathing, progressive muscle relaxation, or splashing cool water on your face to calm acute stress.</li>
+                  <li><strong>Stay Connected &amp; Seek Support:</strong> Check in regularly with friends or family, and speak with a healthcare or mental health professional if distress persists.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- 5. Sleep Support -->
+          <div class="tab-panel" id="panel-sleep">
+            <div class="panel-grid">
+              <div class="panel-card">
+                <h3>Sleep Cycle Bedtime Planner</h3>
+                <p>Adults generally need 7 or more hours of regular sleep per night. Pick your wake-up time to see ideal 90-minute cycle bedtimes.</p>
+                <div class="tool-form">
+                  <label>
+                    <span>Target Wake-up Time</span>
+                    <input type="time" id="wakeTimeInput" value="06:30" />
+                  </label>
+                  <button type="button" id="calcSleepBtn" class="btn btn-primary">Calculate Ideal Bedtimes</button>
+                </div>
+                <div class="inline-result" id="sleepResult">
+                  Recommended bedtimes (with ~15 min to fall asleep): <strong>9:15 PM</strong> (6 cycles / 9 hrs) or <strong>10:45 PM</strong> (5 cycles / 7.5 hrs).
+                </div>
+              </div>
+              <div class="panel-card result-card">
+                <h3>CDC Sleep Hygiene Tips</h3>
+                <ul class="tip-list">
+                  <li><strong>Consistent Schedule:</strong> Go to bed and wake up at the same time every day—including weekends—to steady your circadian rhythm.</li>
+                  <li><strong>Screen-Free Wind-Down:</strong> Power down phones, TVs, and laptops 30–60 minutes before bed; blue light suppresses melatonin.</li>
+                  <li><strong>Watch Late Triggers:</strong> Avoid caffeine and nicotine in the afternoon/evening, and avoid heavy meals or alcohol close to bedtime.</li>
+                  <li><strong>Optimize Your Room:</strong> Keep your bedroom dark, quiet, relaxing, and comfortably cool, and use a calm ritual like reading or light stretching.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- 6. Hygiene & Care -->
+          <div class="tab-panel" id="panel-hygiene">
+            <div class="panel-grid">
+              <div class="panel-card">
+                <h3>Daily Hygiene &amp; Care Tracker</h3>
+                <p>Track essential daily hygiene habits (automatically saved in your browser).</p>
+                <div class="checklist" id="hygieneChecklist">
+                  <label class="check-item"><input type="checkbox" data-hygiene-id="hands" /> <span>Wash hands with soap &amp; running water for at least 20 seconds (backs, between fingers, under nails)</span></label>
+                  <label class="check-item"><input type="checkbox" data-hygiene-id="teeth" /> <span>Brush teeth twice daily for 2 minutes with fluoride toothpaste and clean tongue</span></label>
+                  <label class="check-item"><input type="checkbox" data-hygiene-id="floss" /> <span>Floss daily and rinse after sugary snacks or drinks</span></label>
+                  <label class="check-item"><input type="checkbox" data-hygiene-id="produce" /> <span>Drink safe clean water and wash fruits &amp; vegetables thoroughly before eating</span></label>
+                  <label class="check-item"><input type="checkbox" data-hygiene-id="clothes" /> <span>Bathe regularly, wear clean breathable clothes, and keep living areas ventilated</span></label>
+                </div>
+                <div class="inline-result" id="hygieneScore">Completed: <strong>0 of 5</strong> daily habits</div>
+              </div>
+              <div class="panel-card result-card">
+                <h3>CDC &amp; WHO Hygiene &amp; Preventive Tips</h3>
+                <ul class="tip-list">
+                  <li><strong>5-Step Handwashing:</strong> Wet, lather thoroughly, scrub for 20+ seconds, rinse under clean water, and dry with a clean towel (or use ≥60% alcohol sanitizer when needed).</li>
+                  <li><strong>Key Handwashing Moments:</strong> Always wash before eating or preparing food, after using the restroom, handling waste, coughing/sneezing, or touching animals.</li>
+                  <li><strong>Respiratory Etiquette:</strong> Cover coughs and sneezes with a tissue or your inner elbow—not your bare hands—and dispose of tissues promptly.</li>
+                  <li><strong>Home &amp; Oral Protection:</strong> Launder socks and undergarments regularly, empty stagnant water containers weekly, and schedule routine dental checkups.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AI Wellness Assistant Section -->
+    <section class="section" id="ai-assistant">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">AI Wellness Assistant</span>
+          <h2>Ask the HealthTech Guide</h2>
+          <p>Tap a topic or ask a question below to get instant, practical guidance across all wellness pillars.</p>
+        </div>
+
+        <div class="chat-shell">
+          <div class="chat-prompts" id="quickPrompts">
+            <button type="button" class="prompt-chip" data-prompt="Give me WHO/CDC daily nutrition and hydration tips">🥗 Nutrition &amp; Hydration</button>
+            <button type="button" class="prompt-chip" data-prompt="What are the weekly physical activity and fitness guidelines?">🏃 Weekly Fitness Goal</button>
+            <button type="button" class="prompt-chip" data-prompt="How can I improve my sleep hygiene and duration?">😴 Sleep Hygiene</button>
+            <button type="button" class="prompt-chip" data-prompt="How can I reduce daily stress and support mental well-being?">🪷 Stress &amp; Mind</button>
+            <button type="button" class="prompt-chip" data-prompt="What is the proper 20-second handwashing and oral hygiene routine?">🧼 Hygiene &amp; Care</button>
+          </div>
+
+          <div class="chat-messages" id="chatMessages" aria-live="polite">
+            <div class="msg msg-bot">
+              <div class="msg-avatar">🤖</div>
+              <div class="msg-bubble">
+                Welcome to <strong>HealthTech</strong>! Ask me anything about nutrition, hydration, fitness planning, sleep support, mental well-being, or hygiene care, and I will share practical evidence-based tips.
+              </div>
+            </div>
+          </div>
+
+          <form class="chat-input-row" id="chatForm">
+            <input type="text" id="chatInput" placeholder="Ask about nutrition, workouts, sleep, stress, or hygiene..." autocomplete="off" />
+            <button type="submit" class="btn btn-primary">Send</button>
+          </form>
+          <p class="disclaimer">
+            Educational wellness guide based on general WHO &amp; CDC public-health recommendations — not a substitute for professional medical diagnosis or emergency care.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Reference Guidelines Summary -->
+    <section class="section section-alt" id="daily-summary">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">Daily Quick Reference</span>
+          <h2>Healthy Benchmarks at a Glance</h2>
+          <p>Simple, memorable daily targets drawn from international public health guidance.</p>
+        </div>
+
+        <div class="benchmarks-grid">
+          <div class="benchmark-card">
+            <span class="bm-tag">Nutrition</span>
+            <strong>400 g / 5 Servings</strong>
+            <p>Daily fruits &amp; vegetables, paired with whole grains, legumes, unsaturated fats, and &lt;5 g salt.</p>
+          </div>
+          <div class="benchmark-card">
+            <span class="bm-tag">Fitness</span>
+            <strong>150–300 Min / Week</strong>
+            <p>Moderate aerobic activity plus muscle-strengthening on 2+ days per week and less sitting.</p>
+          </div>
+          <div class="benchmark-card">
+            <span class="bm-tag">Sleep</span>
+            <strong>7+ Hours / Night</strong>
+            <p>Consistent sleep/wake schedule, cool dark room, and screens off 30–60 minutes before bed.</p>
+          </div>
+          <div class="benchmark-card">
+            <span class="bm-tag">Hygiene</span>
+            <strong>20 Sec Wash • 2×2 Brush</strong>
+            <p>Scrub hands with soap for 20+ seconds and brush teeth twice daily for 2 minutes with fluoride.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Clean Footer (No personal names, places, or ID numbers) -->
+  <footer class="site-footer">
+    <div class="container footer-simple">
+      <div class="footer-brand">
+        <strong>HealthTech — AI-Powered Wellness Guide</strong>
+        <p>Promoting a Healthier Community with AI • Community Service Project</p>
+      </div>
+      <div class="footer-links">
+        <a href="#features">Features</a>
+        <a href="#wellness-guide">Wellness Guide</a>
+        <a href="#ai-assistant">AI Assistant</a>
+        <a href="#daily-summary">Quick Guidelines</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
